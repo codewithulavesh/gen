@@ -1,0 +1,16 @@
+gensim
+scikit-learn
+matplotlib
+numpy
+cohere
+transformers
+torch
+langchain
+langchain-core
+langchain-cohere
+langchain-community
+wikipedia
+pydantic
+faiss-cpu
+sentence-transformers
+pypdf
